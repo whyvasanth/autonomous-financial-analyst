@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment
+backend/.env
+frontend/.env.local
+
+# Data outputs
+backend/data/reports/*.json
+!backend/data/reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

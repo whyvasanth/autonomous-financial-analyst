@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-bg text-ink;
+}
+
+.card {
+  @apply rounded-2xl bg-panel shadow-panel p-5;
+}
+
+.section-title {
+  @apply text-lg font-semibold tracking-tight text-slate-900;
+}
